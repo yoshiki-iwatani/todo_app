@@ -1,25 +1,27 @@
 package task;
 
-/**タスクの管理を行う */
+/**タスク1件分の情報を保持するクラス */
 public class Task {
-    private String title;
-    private boolean done;
+    private String title; //タスクのタイトル
+    private boolean done; //タスクが完了しているかどうか
 
-    //コンストラクタの作成
+    /*コンストラクタの作成*/
     public Task(String title) {
         this.title = title; //タスクのタイトル
-        this.done = false; //タスクの完了状態(デフォルトは未完了)
+        this.done = false; //タスク生成時では未完了
     }
 
-    //getter/setter
+    /*タスク名を取得*/
     public String getTitle() {
         return title; //取得したタスク名をtitleに返す
     }
+    /*タスクが完了しているかを取得する */
     public boolean isDone() {
         return done; //取得した完了フラグをdoneに返す
     }
+    /*タスクの完了状態を更新する */
     public void setDone(boolean done) {
-        this.done = done; //タスクが完了した時に変更を加えるための入り口
+        this.done = done; 
     }
 
 }
